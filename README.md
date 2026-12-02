@@ -9,7 +9,9 @@ A one-liner joke about AI agents writing code, printed by a tiny Python program.
 ## Run it
 
 ```sh
-python3 main.py
+python3 main.py              # print the one-liner
+python3 main.py --line 1     # print line 1 explicitly
+python3 main.py --help       # show all options
 ```
 
 ---
